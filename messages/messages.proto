@@ -17,7 +17,7 @@
 
 syntax = "proto3";
 
-package hlucas.telnet_hello;
+package hamiltonjlucas.telnet_hello;
 
 // One line of input from a telnet client. session_id identifies the TCP
 // connection; line is the text the client sent (no trailing CRLF). event

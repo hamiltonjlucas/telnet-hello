@@ -1,4 +1,4 @@
-name: hlucas/telnet-hello
+name: hamiltonjlucas/telnet-hello
 version: 0.1.0
 language: python
 nodes:

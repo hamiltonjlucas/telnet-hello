@@ -24,15 +24,15 @@ _sym_db = _symbol_database.Default()
 
 
 
-DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x0emessages.proto\x12\x13hlucas.telnet_hello\"@\n\rTelnetRequest\x12\x12\n\nsession_id\x18\x01 \x01(\t\x12\x0c\n\x04line\x18\x02 \x01(\t\x12\r\n\x05\x65vent\x18\x03 \x01(\t\".\n\x0eTelnetResponse\x12\r\n\x05reply\x18\x01 \x01(\t\x12\r\n\x05\x63lose\x18\x02 \x01(\x08\x62\x06proto3')
+DESCRIPTOR = _descriptor_pool.Default().AddSerializedFile(b'\n\x0emessages.proto\x12\x1bhamiltonjlucas.telnet_hello\"@\n\rTelnetRequest\x12\x12\n\nsession_id\x18\x01 \x01(\t\x12\x0c\n\x04line\x18\x02 \x01(\t\x12\r\n\x05\x65vent\x18\x03 \x01(\t\".\n\x0eTelnetResponse\x12\r\n\x05reply\x18\x01 \x01(\t\x12\r\n\x05\x63lose\x18\x02 \x01(\x08\x62\x06proto3')
 
 _globals = globals()
 _builder.BuildMessageAndEnumDescriptors(DESCRIPTOR, _globals)
 _builder.BuildTopDescriptorsAndMessages(DESCRIPTOR, 'messages_pb2', _globals)
 if not _descriptor._USE_C_DESCRIPTORS:
   DESCRIPTOR._loaded_options = None
-  _globals['_TELNETREQUEST']._serialized_start=39
-  _globals['_TELNETREQUEST']._serialized_end=103
-  _globals['_TELNETRESPONSE']._serialized_start=105
-  _globals['_TELNETRESPONSE']._serialized_end=151
+  _globals['_TELNETREQUEST']._serialized_start=47
+  _globals['_TELNETREQUEST']._serialized_end=111
+  _globals['_TELNETRESPONSE']._serialized_start=113
+  _globals['_TELNETRESPONSE']._serialized_end=159
 # @@protoc_insertion_point(module_scope)

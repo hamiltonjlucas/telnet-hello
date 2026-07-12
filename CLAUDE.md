@@ -1,4 +1,4 @@
-# hlucas/telnet-hello — Axiom node package
+# hamiltonjlucas/telnet-hello — Axiom node package
 
 This is an Axiom node package (language: **python**). Axiom turns plain typed
 functions into deployed, auto-scaling endpoints — you build the whole package
@@ -28,7 +28,7 @@ def my_node(ax: AxiomContext, input: InputMsg) -> OutputMsg:
 4. `axiom generate` — compile messages into `gen/` bindings.
 5. Validate — `axiom validate --json`. Fix each `ok:false` check (the `detail` tells you how); loop until `passed:true`.
 6. Run locally — `axiom dev` (serves on :8083, JSON↔protobuf bridge), then `curl -s localhost:8083/nodes/MyNode -d '{...}'`.
-7. Commit AND push to a git remote, then `axiom push --json` (tenant-private) and finally `axiom publish hlucas/telnet-hello@<version>` (public, immutable).
+7. Commit AND push to a git remote, then `axiom push --json` (tenant-private) and finally `axiom publish hamiltonjlucas/telnet-hello@<version>` (public, immutable).
 
 ## Sharp edges (where agents fail)
 
