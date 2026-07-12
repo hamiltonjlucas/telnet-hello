@@ -1,0 +1,7 @@
+name: hlucas/telnet-hello
+version: 0.1.0
+language: python
+nodes:
+    - name: HandleLine
+      input: TelnetRequest
+      output: TelnetResponse

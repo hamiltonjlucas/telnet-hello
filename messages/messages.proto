@@ -1,0 +1,36 @@
+// This file defines the data contracts (messages) for your Axiom package.
+// Every node's --input and --output refers to a message defined here.
+//
+// Run `axiom create message <Name>` to scaffold a new message below.
+// Run `axiom generate` to compile these definitions into language bindings in gen/.
+//
+// DOCUMENTATION
+//   Comments written directly above a message or field declaration are extracted
+//   automatically at publish time and shown in the Axiom registry as documentation.
+//   Write your descriptions there — no separate doc files needed.
+//
+//   Leading comment  (no blank line before the declaration) → registry description ✓
+//   Detached comment (blank line before the declaration)    → ignored by registry  ✗
+//
+// This file is yours to edit. Axiom only appends new message blocks — it never
+// overwrites or removes content you have written.
+
+syntax = "proto3";
+
+package hlucas.telnet_hello;
+
+// One line of input from a telnet client. session_id identifies the TCP
+// connection; line is the text the client sent (no trailing CRLF). event
+// distinguishes lifecycle: "connect" (banner request), "line", "disconnect".
+message TelnetRequest {
+  string session_id = 1; // Stable ID for the client connection
+  string line       = 2; // The line of text the client sent (empty on connect)
+  string event      = 3; // "connect" | "line" | "disconnect"
+}
+
+// The server's reply to a telnet client. reply is written back to the socket
+// (CRLF appended by the bridge); close tells the bridge to end the connection.
+message TelnetResponse {
+  string reply = 1; // Text to send back to the client
+  bool   close = 2; // If true, the bridge closes the connection after replying
+}
